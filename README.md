@@ -8,7 +8,7 @@
 
 红果短剧电脑版（Mac），适用于 macOS 13+，提供 Apple Silicon / Intel 通用 DMG 安装包。
 
-[下载 v1.3.10 完整 DMG](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/download/v1.3.10/HongguoMac-1.3.10-universal.dmg) · [项目官网](https://strivetolearncode.github.io/hongguo-short-drama-macos/) · [校验文件](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/download/v1.3.10/SHA256SUMS.txt) · [反馈问题](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/issues)
+[下载 v1.3.12 完整 DMG](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/download/v1.3.12/HongguoMac-1.3.12-universal.dmg) · [项目官网](https://strivetolearncode.github.io/hongguo-short-drama-macos/) · [校验文件](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/download/v1.3.12/SHA256SUMS.txt) · [反馈问题](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/issues)
 
 </div>
 
@@ -21,12 +21,12 @@
 - **Mac 桌面播放**：支持最高 4 倍速、全屏和置顶小窗，游客模式的收藏与续播位置保存在本机。
 - **直接下载安装**：前往 [GitHub Releases 下载红果短剧 Mac 版](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/latest)，或查看 [Mac 版下载与安装指南](https://strivetolearncode.github.io/hongguo-short-drama-macos/#install)。
 
-## 1.3.10｜修复高清播放与切集失败
+## 1.3.12｜清理不可播放来源并稳定三路片源
 
-- 修复打开未缓存分集或点击下一集时提示“片源服务未返回内容”的问题。片源支持时可选 1080p。
-- 退出旧版后覆盖安装，保留收藏、观看进度、离线下载和播放缓存。
+- 默认片单仅保留红果、西饭、河马三路来源，移除仅试看、DRM 和无法授权的平台入口。
+- 可播放来源统一使用应用内播放器，覆盖安装保留收藏、观看进度、离线下载和播放缓存。
 
-macOS 13+ 通用包，build 53。账号推荐未验收，安装包尚未经过 Apple 公证。[发行说明](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/tag/v1.3.10)
+macOS 13+ 通用包，build 55。游客与目录推荐已验收，账号推荐因当前环境未登录而未配置，安装包尚未经过 Apple 公证。[发行说明](https://github.com/StriveToLearnCode/hongguo-short-drama-macos/releases/tag/v1.3.12)
 
 ## 1.3.9｜播放器与离线剧库更新
 
@@ -187,7 +187,7 @@ Mac 登录同一红果账号，可查看收藏、观看历史、预约和点赞�
 
 macOS 13+，Apple Silicon / Intel 通用包。Apple Silicon 已构建与验收；物理 Intel Mac、macOS 13 和全新 macOS 用户账户仍待实机验证。
 
-1. 下载 v1.3.10 DMG，可用同版 `SHA256SUMS.txt` 核验；安装包 SHA-256 为 `5e128e7b210674012fa0b9adc7dffe5c1bc370caaeec2501a07c14feba626494`。
+1. 下载 v1.3.12 DMG，可用同版 `SHA256SUMS.txt` 核验；安装包 SHA-256 为 `0206f51d6de8475ce0b97c529287f4e87c2678c25ff0b59ac97c05e703967b15`。
 2. 打开 DMG，将“红果短剧 Mac 版”拖入“应用程序”，覆盖安装保留已有收藏、历史与设置。
 3. 从“应用程序”启动。安装包采用临时签名，尚未经过 Apple 公证。如果系统仅提示无法验证开发者，可在“系统设置 → 隐私与安全性”中针对本应用确认打开。若提示恶意软件或“将损坏你的电脑”，停止安装并反馈，不要关闭系统防护。
 4. 首次启动所需组件内置；找剧、播放与账号同步需要联网。
